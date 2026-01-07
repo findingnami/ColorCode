@@ -11,7 +11,7 @@ import SwiftUI
 struct ColorCodeApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            ColorCodeView()
         }
     }
 }
